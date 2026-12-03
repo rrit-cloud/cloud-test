@@ -1,2 +1,6 @@
 
 Hello welcome to devops class
+
+Today i am going to explain git commands.
+
+My name is mahesh
